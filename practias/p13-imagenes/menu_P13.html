@@ -10,20 +10,17 @@
       font-size: 100%;
       line-height: 175%;
       margin: 0 15% 0;
-      background-color: hsl(180, 62%, 83%);
-      background-image: url(./images/bullseye.png);
-      background-repeat: no-repeat;
-      background-position: center;
-      background-attachment: fixed;
+      background:
+      url(./images/blackgoose.png) no-repeat center fixed,
+      url(./images/bullseye.png) repeat,
+       hsl(180, 62%, 83%);
+       background-size: contain;
     }
     #header {
       margin-top: 0;
       padding: 3em 1em 2em 1em;
       text-align: center;
-      background-color: rgba(255, 255, 255, 0.5);
-      background-image: url(./images/purpledot.png);
-      background-repeat: repeat-x;
-      background-position: 0 100%;
+      background: rgba(255, 255, 255, 0.5) url(./images/purpledot.png) repeat-x left bottom;
     }
     
     a:link {
